@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container1">
+            <h1>Weather Forecast</h1>
+        </div>
+
+        <div class="container2">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <div class="dropdown">
+                <button id="searchBtn">Search</button>
+                <div class="dropdown-content" id="searchDropdown"></div>
+            </div>
+            <button id="locationBtn">📍 Use My Location</button>
+            <!--<input type="text" id="cityInput" placeholder="Enter city name">
+            <button id="searchBtn">Search</button>-->
+        </div>
+    </header>
+    <main class="main-container">
+        <div id="currentWeather">
+            <div class="date"></div>
+            <div class="cityNameDisplay">
+                <!--<h1>London</h1>-->
+            </div>
+            <div class="humidity">
+                <div class="icon" id="HIcon"></div>
+                <div class="value" id="HValue">
+                    <h3></h3>
+                    <h6></h6>
+                </div>
+            </div>
+            <div class="wind">
+                <div class="icon" id="WIcon"></div>
+                <div class="value" id="WValue">
+                    <h3></h3>
+                    <h6></h6>
+                </div>
+
+            </div>
+
+        </div>
+        <div id="forecast">
+            <div class="temperature" style="font-size: 60px;"></div>
+            <div class="weather-condition"></div>
+            <div class="min-max-temp"></div>
+        </div>
+    </main>
+    <div class="DaysForecast">
+        <div class="day1">
+            <h2></h2>
+            <img src="" alt="">
+            <h3></h3>
+            <h3></h3>
+            <h3></h3>
+        </div>
+        <div class="day2">
+            <h2></h2>
+            <img src="" alt="">
+            <h3></h3>
+            <h3></h3>
+            <h3></h3>
+        </div>
+        <div class="day3">
+            <h2></h2>
+            <img src="" alt="">
+            <h3></h3>
+            <h3></h3>
+            <h3></h3>
+        </div>
+        <div class="day4">
+            <h2></h2>
+            <img src="" alt="">
+            <h3></h3>
+            <h3></h3>
+            <h3></h3>
+        </div>
+        <div class="day5">
+            <h2></h2>
+            <img src="" alt="">
+            <h3></h3>
+            <h3></h3>
+            <h3></h3>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
